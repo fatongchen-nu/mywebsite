@@ -105,8 +105,8 @@ export const entries = [
       ['Background', 'Computer vision now steers cars and drones through city streets, yet people who are blind or have low vision, who walk the same streets, have gained far less from it. I first saw what this technology could do on an autonomous driving research project at Ohio State, and I started VisualGuide in October 2025 to point it at that gap. A useful assistive camera has to surface the right cue in time, and an alert on every frame makes it harder to tell which one matters.'],
       ['Project question', 'How can an Android app turn a live camera feed into timely spoken cues about nearby obstacles?'],
       ['My contribution', [
-        'I founded and led a small team and spoke with blind content creators about what makes a cue useful while moving. I translated those conversations into engineering priorities: minimize delay, surface nearby obstacles, and avoid a stream of repetitive alerts.',
-        'The team built the Android detection and alert pipeline. Within that work, I helped prioritize how quickly a detection should become a cue and how often the app should repeat it.'
+        'I founded and led a small team and spoke with blind content creators about what makes a cue useful while moving. What they told me became the team’s priorities: keep the delay short, focus on obstacles close by, and don’t repeat the same alert over and over.',
+        'The team built the Android detection and alert pipeline. I helped decide how quickly a detection should turn into a spoken cue and how often the app should repeat it.'
       ]],
       ['Outcome', 'We built a working Android app that runs on a phone, uses its camera to detect obstacles, and reads out spoken alerts. The screenshot shows the app waiting at a crosswalk during testing.']
     ],
@@ -124,8 +124,8 @@ export const entries = [
       ['Background', 'Hiring someone for a local job usually means scrolling through listings, comparing profiles, and messaging several providers before anyone is booked. Providers face the other side of the same problem: to get work, they have to market themselves and compete for attention one listing at a time. Helo works more like Uber. A customer describes the task, and the platform matches it to a suitable provider automatically. That puts a lot of weight on the matching rules, especially for new providers, who have little review history and would otherwise be judged on a handful of ratings.'],
       ['Project question', 'How can a marketplace match customers with providers automatically while giving new providers a fair chance to be matched?'],
       ['My contribution', [
-        'I led the product and reputation design around an early marketplace problem: how to make ratings useful when many providers are new. I specified Bayesian adjustment to stabilize sparse ratings and time weighting so recent experiences count more. I also considered how to surface review patterns that merit scrutiny.',
-        'I worked on the quality and administrative review flows alongside matching. The central trade-off was how much confidence the marketplace should require before a provider’s rating materially affects their visibility, especially when the provider is still building a track record.'
+        'I led the product and reputation design around an early marketplace problem: how to make ratings useful when many providers are new. I specified Bayesian adjustment to stabilize sparse ratings and time weighting so recent experiences count more. I also looked at how to flag suspicious review patterns.',
+        'I worked on the quality and administrative review flows alongside matching. The hardest question was how many reviews a new provider should need before their rating really changes how often they get matched.'
       ]],
       ['Outcome', 'The MVP included task posting, service categories, matching, and administrative review. The archived landing page shows how customers submitted a request.']
     ],
