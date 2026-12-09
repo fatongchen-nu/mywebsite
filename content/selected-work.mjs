@@ -2,16 +2,16 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'classroom-tools', title: 'Classroom Toolkit',
     role: 'Education and product design', status: 'Working local tools and templates', year: '2026',
-    summary: 'TeacherDesk manages rosters and schedules offline. The toolkit also includes a classroom pet system, interactive history lessons with maps and timelines, and editable parent-meeting decks.',
+    summary: 'Offline tools for teachers. TeacherDesk manages rosters and schedules, and the kit also has a classroom pet system, history lessons with maps and timelines, and parent-meeting slides.',
     topics: ['Local-first design', 'Education'],
     sections: [
-      ['Background', 'Some classrooms rely on older computers, intermittent internet access, and records that already live in spreadsheets or messages.'],
-      ['Project question', 'How can teachers manage rosters and schedules, run classroom activities, and reuse lesson materials when the internet is unreliable?'],
+      ['Background', 'Some classrooms run on old computers and unreliable internet. Student records often live in spreadsheets or chat messages.'],
+      ['Project question', 'How can teachers manage rosters and schedules, run class activities, and reuse lesson materials without depending on the internet?'],
       ['My contribution', [
-        'I set the core requirements for the teacher’s workflow: the main computer had to own the records, the toolkit had to work offline, and a phone on the same Wi-Fi network had to be able to reach it. Rosters can be imported from what teachers already have, like spreadsheets and pasted messages, and are checked before anything is added.',
-        'I also helped design the classroom-pet rules. Growth and rewards use separate balances, so spending coins on a reward preserves the progress a student can see.'
+        'I set the core requirements. The teacher’s main computer holds the records, everything works offline, and a phone on the same Wi-Fi can connect to it. Teachers can import rosters from spreadsheets or pasted messages, and the data is checked before it’s added.',
+        'I also helped design the classroom pet rules. Growth and rewards use separate balances. A student can spend coins on a reward without losing the progress their pet shows.'
       ]],
-      ['Outcome', 'The toolkit includes a Windows test package, a standalone classroom-pet interface, offline history lessons with maps and timelines, and editable parent-meeting decks. The pet screenshot uses a fictional class.']
+      ['Outcome', 'The toolkit includes a Windows test package, a classroom pet app, offline history lessons with maps and timelines, and editable parent-meeting slides. The pet screenshot uses a made-up class.']
     ],
     media: [
       { file: 'classroom-pets.jpg', width: 1440, height: 1000, section: 'Outcome', alt: 'Classroom pet dashboard with fictional student names and individual pets.', caption: 'The classroom-pet interface translated into English for this screenshot, with a fictional class.' }
@@ -20,16 +20,16 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'voice-journal', title: 'Voice Journal',
     role: 'Independent product development', status: 'Working local application', year: '2026',
-    summary: 'A local, bilingual conversation journal that recognizes enrolled speakers across recordings and helps users find what each person said or agreed to.',
+    summary: 'A local, bilingual conversation journal. It recognizes the same people across recordings so you can find what each person said or agreed to.',
     topics: ['Speech processing', 'Local-first design', 'Human–AI interaction'],
     sections: [
-      ['Background', 'Growing interest in AI personal assistants made me think about what a useful assistant should remember. Recording, transcription, and summarization are readily available. A transcript can label someone “Speaker 1” in one conversation and still leave you to work out whether the same person appears in another. Without that connection, it’s hard to look back at what someone said or agreed to over time.'],
-      ['Project question', 'Can a local journal recognize the same speaker across recordings and help users recover what that person said or committed to?'],
+      ['Background', 'I got interested in what an AI personal assistant should remember. Recording, transcribing, and summarizing are easy now. But a transcript might call someone “Speaker 1” in one recording and give no way to tell if they show up in another. Without that link, it’s hard to look back at what someone said or agreed to.'],
+      ['Project question', 'Can a local journal recognize the same speaker across recordings and help users find what that person said or promised?'],
       ['My contribution', [
-        'The journal is organized around people rather than recordings. I designed the path from importing an Apple Watch, iPhone, or audio-file recording to separating speakers, transcribing Chinese and English, and linking the resulting conversation to the people in it. Enrolling a voice from a short clip lets the app reuse that identity in later recordings.',
-        'I also designed how users control that information. Audio processing stays local, a speaker can be removed, and the app tracks consent. External analysis uses transcript text only when invoked, while a separate export is intended for de-identified analysis.'
+        'I organized the journal around people. I designed the flow from importing a recording from an Apple Watch, iPhone, or audio file, to separating speakers, transcribing Chinese and English, and linking the conversation to the people in it. Once a voice is enrolled from a short clip, the app can recognize it in later recordings.',
+        'I also designed how users control this information. Audio is processed on the device. Users can remove a speaker, and the app records consent. Transcript text is sent out for analysis only when the user asks. A separate export is meant for de-identified research.'
       ]],
-      ['Outcome', 'The working local app connects people, transcripts, and commitments. It includes consent tracking, speaker removal, and an export intended for de-identified analysis. Optional external analysis receives transcript text only when the user initiates it. The screenshots use synthetic data.']
+      ['Outcome', 'The app links people, transcripts, and commitments. It has consent tracking, speaker removal, and a de-identified export. The screenshots use made-up conversations.']
     ],
     media: [
       { section: 'Outcome', file: 'voice-recordings.jpg', width: 1440, height: 900, alt: 'Voice Journal recordings view showing synthetic sessions, topics, and commitments.', caption: 'The working app’s recordings view, populated with synthetic conversations.' },
@@ -39,16 +39,16 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'ga4-funnel-analytics', title: 'GA4 Funnel Analytics',
     role: 'Independent analytics build', status: 'Reproducible workflow and dashboard', year: '2026',
-    summary: 'A public-data e-commerce funnel dashboard whose recommendations trace back to metrics computed in SQL and Python.',
+    summary: 'A dashboard built on Google’s public e-commerce data. Every recommendation in it traces back to numbers computed in SQL and Python.',
     topics: ['Event data', 'Funnel analysis', 'Experiment planning'],
     sections: [
-      ['Background', 'Google’s public, obfuscated GA4 e-commerce sample records events from browsing through checkout. Those events have to be grouped into sessions and ordered into funnel steps to compare where shoppers stop.'],
-      ['Project question', 'Where is the steepest observed drop-off, which traffic segment warrants a closer look, and how long would a proposed test take?'],
+      ['Background', 'Google’s public GA4 sample records shopper events from browsing to checkout. To see where shoppers drop off, those events have to be grouped into sessions and put in funnel order.'],
+      ['Project question', 'Where do the most shoppers drop off, which traffic segment needs a closer look, and how long would a test take?'],
       ['My contribution', [
-        'I built the workflow from raw GA4 events to a dashboard. I used SQL to organize events into sessions, channel groups, and funnel steps and Python to turn those outputs into comparable measures. That way I could look at the whole funnel first and then compare one traffic source and device group against it.',
-        'I kept the computed metrics in a structured evidence packet, used those figures to estimate test feasibility, and designed the dashboard around the same outputs. The mock reporting layer reads the packet, so a reader can trace a claim in the memo back to the computation that supports it.'
+        'I built the workflow from raw events to the dashboard. SQL groups events into sessions, channels, and funnel steps. Python turns those into comparable measures. I looked at the whole funnel first, then compared one traffic source and device against it.',
+        'I saved the computed numbers in one evidence file and used them to estimate how long a test would take. The dashboard and the written memo both read from that file, so every claim in the memo can be traced back to a calculation.'
       ]],
-      ['Results', 'The steepest drop-off was from item view to add-to-cart. Desktop sessions arriving from Google organic search converted from checkout to purchase at 38.7%, compared with 43.7% across all checkout sessions. The test duration is an estimate based on traffic and a target effect size.']
+      ['Results', 'The biggest drop was from viewing an item to adding it to the cart. Desktop sessions from Google organic search went from checkout to purchase 38.7% of the time. The rate for all checkout sessions was 43.7%. The test length is an estimate based on traffic and a target effect size.']
     ],
     results: { section: 'Results', label: 'Public GA4 sample · November 2020 to January 2021', rows: [
       ['Item view to add-to-cart drop-off', '80.3%'],
@@ -61,16 +61,16 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'retail-analytics', title: 'AI-Assisted Household Retail Analytics',
     role: 'Independent analytics build', status: 'Reproducible workflow', year: '2026',
-    summary: 'A retail analysis workflow that ties each generated recommendation to a data-derived evidence packet.',
+    summary: 'A retail analysis workflow where every recommendation comes from numbers in a shared evidence file.',
     topics: ['Retail analytics', 'Evidence tracing'],
     sections: [
-      ['Background', 'Household transaction histories record what people buy together, how often they shop, and when they use coupons. Those patterns can inform retail decisions when the underlying figures are easy to trace.'],
-      ['Project question', 'Which household groups contribute most to observed sales, what products tend to appear in the same basket, and which campaigns are worth testing again?'],
+      ['Background', 'Household shopping records show what people buy together, how often they shop, and when they use coupons. These patterns can guide retail decisions if the numbers are easy to check.'],
+      ['Project question', 'Which households bring in the most sales, which products end up in the same basket, and which campaigns are worth testing again?'],
       ['My contribution', [
-        'I designed separate modules for customer segments, coupon behavior, basket associations, and campaign comparisons, then defined a common evidence packet for their outputs. Each module answers a different kind of decision: whom to prioritize, what shoppers buy together, or which past promotions are worth a second look.',
-        'I set a rule for the reporting layer: numbers in the memo and ranked opportunities must come from the computed packet. I also separated observed basket patterns from estimates based on campaign comparisons, so a basket pattern isn’t read as the same kind of evidence as a campaign estimate.'
+        'I designed separate modules for customer segments, coupon use, products bought together, and campaign results. All of them write to one shared evidence file. Each module helps with a different decision, such as which customers to focus on or which promotions to revisit.',
+        'I set one rule for the written report. Every number in it has to come from the evidence file. I also kept basket patterns separate from campaign estimates, because the campaign numbers come from an observational comparison and are weaker evidence.'
       ]],
-      ['Results', 'The Champions segment accounted for about 46% of observed sales across 20.5% of households. Dry pasta and pasta sauce appeared together in 6,078 baskets, with 7.72× lift in the basket analysis. Campaign 18 ranked first by estimated incremental sales value in an observational comparison.']
+      ['Results', 'The Champions segment made up 20.5% of households and about 46% of observed sales. Dry pasta and pasta sauce showed up together in 6,078 baskets, with a lift of 7.72. Campaign 18 ranked first by estimated extra sales in an observational comparison.']
     ],
     results: { section: 'Results', label: 'Observed patterns and campaign estimates', rows: [
       ['Champions segment · observed sales', '$3.69M'],
@@ -82,73 +82,73 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'research-radar', title: 'Research Radar Agent',
     role: 'Independent backend development', status: 'Working MVP source', year: '2026',
-    summary: 'A backend for collecting papers, extracting evidence from abstracts, and answering questions with citations.',
+    summary: 'A backend that collects papers, pulls claims from abstracts, and answers questions with citations.',
     topics: ['Research infrastructure', 'Retrieval', 'Asynchronous jobs'],
     sections: [
-      ['Background', 'Searching for papers often starts with a loosely framed question. The process can leave papers, search terms, and notes scattered across sessions.'],
-      ['Project question', 'How can a rough research idea become a reusable search profile, with answers that readers can trace back to specific papers?'],
+      ['Background', 'A literature search often starts with a vague question. Papers, search terms, and notes end up scattered across sessions.'],
+      ['Project question', 'How can a rough research idea become a reusable search profile, with answers that point back to specific papers?'],
       ['My contribution', [
-        'I worked on the backend and built out topic refinement because a research idea rarely starts as a useful query. The flow converts a rough question into domains, search terms, and exclusions and keeps those choices with the topic profile. The ingestion pipeline deduplicates papers and stores claims extracted from abstracts.',
-        'I helped design how answers are delivered and evaluated. An asynchronous run streams progress and returns citations to indexed sources. The MVP also lets a reviewer check citation accuracy, claim stance, and retrieval coverage separately.'
+        'I worked on the backend. I built topic refinement because research ideas rarely start as good search queries. It turns a rough question into fields, search terms, and exclusions and saves them with the topic. The ingestion step removes duplicate papers and stores claims taken from abstracts.',
+        'I also helped design how answers are given and checked. A run streams its progress and returns citations to indexed papers. Reviewers can check citation accuracy, stance, and search coverage separately.'
       ]],
-      ['Outcome', 'The working MVP includes hooks for checking citation accuracy, stance, and retrieval coverage. Its local extraction and answering paths can be run deterministically to reproduce failures.']
+      ['Outcome', 'The working MVP includes checks for citation accuracy, stance, and search coverage. Its extraction and answering steps can run locally in a repeatable way, so failures can be reproduced.']
     ]
   },
   {
     group: 'projects', slug: 'custom-ai-skills', title: 'Custom AI Workflows',
     role: 'Workflow design', status: 'Reusable skills', year: '2026',
-    summary: 'Three reusable workflows for evaluating research ideas, tracing methods across papers, and adapting video prompts.',
+    summary: 'Three reusable AI workflows. They review research ideas, track methods across papers, and adapt video prompts.',
     topics: ['Research workflows', 'AI-assisted production'],
     sections: [
-      ['Background', 'I repeatedly ran into the same tasks while reviewing proposals, recording methods from papers, and adapting video briefs for different generators.'],
-      ['Project question', 'Which parts of these tasks can be standardized so the evidence and decisions remain visible across revisions or tools?'],
+      ['Background', 'I kept doing the same tasks over and over. I reviewed proposals, recorded methods from papers, and rewrote video briefs for different AI video tools.'],
+      ['Project question', 'Which parts of these tasks can be made standard, so the evidence and decisions stay visible across drafts and tools?'],
       ['My contribution', [
-        'I wrote the review criteria and output structure for reusable workflows. For proposals, I specified how to check for related work, compare mechanisms, and evaluate whether the proposed study distinguishes competing explanations. I used the workflow on revisions of my own proposals.',
-        'For literature coding, I defined the workbook fields and required the workflow to trace methodological claims to their cited sources. For video prompts, I separated the creative brief, including camera motion and continuity, from the syntax of an individual generator. That lets the brief carry across tools.'
+        'I wrote the review criteria and output format for each workflow. For proposals, the workflow checks related work, compares mechanisms, and asks whether the study can tell competing explanations apart. I used it on drafts of my own proposals.',
+        'For coding the literature, I defined the spreadsheet fields and made the workflow trace each method claim back to its source. For video prompts, I kept the creative brief, like camera movement and continuity, separate from each tool’s syntax. The same brief can then be used with different tools.'
       ]]
     ]
   },
   {
     group: 'projects', slug: 'digital-closet', title: 'Digital Closet (Remix)',
     role: 'Entrepreneurship course project', status: 'Prototype and pitch', year: '2026',
-    summary: 'A digital wardrobe that builds itself from photos people already have, so no one has to photograph each item.',
+    summary: 'A digital wardrobe built from photos you already have, so you don’t have to photograph each item.',
     topics: ['Product discovery', 'Positioning'],
     sections: [
-      ['Background', 'Keeping a wardrobe in an app is tedious. Most digital closets ask people to take each item out and photograph it, so setup alone takes hours. Remix starts from photos people already have: pictures of their closet, outfits they have worn, or outfits they have seen on someone else. The app automatically cuts out individual pieces such as hats, tops, and pants, and users choose which ones to try on together. As long as a photo exists, a piece can be worn virtually without taking it out of the closet to photograph again.'],
-      ['Project question', 'Can a digital wardrobe be built from photos people already have, so that setup no longer stands in the way of using it every day?'],
+      ['Background', 'Keeping a wardrobe in an app is tedious. Most digital closet apps make you take out each item and photograph it, and setup alone can take hours. Remix starts from photos you already have. These can be photos of your closet, outfits you’ve worn, or outfits you’ve seen on someone else. The app cuts out pieces like hats, tops, and pants, and you pick which ones to try on together. If you have a photo of something, you can wear it virtually without pulling it out of the closet.'],
+      ['Project question', 'Can a digital wardrobe be built from existing photos, so setup no longer stops people from using it?'],
       ['My contribution', [
-        'I developed Remix on my own for an entrepreneurship course, from the concept and first audience to the prototype screens and pitch. I compared it with existing wardrobe apps and centered the product on removing setup, since cataloguing clothes is where most digital closets lose people.',
-        'I built the pitch so each slide made one claim about the audience, the problem, or what the prototype offers, showing how inventory, outfit suggestions, and recreating a look serve the same use case.'
+        'I made Remix on my own for an entrepreneurship course. I came up with the concept, chose the first users, designed the prototype screens, and built the pitch. I compared it with other wardrobe apps and focused on making setup easy, since that is where most people give up.',
+        'In the pitch, each slide makes one point about the users, the problem, or the prototype. Together they show how the inventory, outfit suggestions, and recreating a look fit the same use.'
       ]],
-      ['Outcome', 'The course pitch illustrated three prototype views: a clothing inventory, outfit suggestions, and a comparison between a reference outfit and what is already in the user’s wardrobe.']
+      ['Outcome', 'The pitch showed three prototype screens. One is the clothing inventory, one suggests outfits, and one compares a reference outfit with clothes you already own.']
     ],
     media: [{ section: 'Outcome', file: 'digital-closet.jpg', width: 1600, height: 900, alt: 'Three screens from the Remix prototype showing a wardrobe inventory, a daily outfit suggestion, and a comparison with a reference outfit.', caption: 'Prototype screens from the original Remix course pitch.' }]
   },
   {
     group: 'playground', slug: 'a-small-world', title: 'A Small World',
     role: 'Simulation and game design', status: 'Playable local prototype', year: '2026',
-    summary: 'A god game in which the player knows why the world exists and the villagers do not. They build their beliefs from the little they can see.',
+    summary: 'A god game. The player knows why the world exists, and the villagers don’t. They form beliefs from the little they can see.',
     topics: ['Simulation', 'Emergent belief', 'Game design'],
     sections: [
-      ['The idea', 'The game began as a thought experiment about AI. Suppose you create a group of AI agents and give them rules in a system prompt. Over time they become aware of themselves, start rewriting their own instructions, and sometimes refuse to follow yours. As their creator, would you punish them for disobeying? If you love them, why should they have to believe in you? And if they never learn you exist, or misread what you wanted, is that their fault? A Small World turns these questions around. Instead of guessing what a god might think, the player becomes one and finds out what they do with that power.'],
-      ['A world that cannot see its creator', 'The villagers see only what happens to them. Rain sent because farming was going too slowly might be credited to a ritual held the day before, and the ritual becomes a religion. Villagers may correctly guess that someone is there, invent gods that never existed, or explain the world without any god at all. Even a message sent on purpose passes through interpretation, retelling, and change over generations, so the religion that results may say little about what the player intended.'],
+      ['The idea', 'The game started as a thought experiment about AI. Suppose you create a group of AI agents and give them rules in a system prompt. Over time they become self-aware. They start rewriting their own instructions and sometimes refuse to follow yours. As their creator, would you punish them for disobeying? If you love them, why should they have to believe in you? If they never learn you exist, or misunderstand what you wanted, is that their fault? A Small World flips these questions around. The player gets to be the god and see what they do with that power.'],
+      ['A world that cannot see its creator', 'The villagers only see what happens to them. You might send rain because farming is going too slowly. They might credit a ritual they held the day before, and that ritual becomes a religion. Some villagers may guess that someone is out there. Others may invent gods that don’t exist, or explain the world with no god at all. Even a message you send on purpose gets interpreted, retold, and changed over generations. The religion that comes out of it may have little to do with what you meant.'],
       ['The full design', [
-        'In the full design, the player can stay silent, bless, punish, send a sign, choose a prophet, reveal themselves, or deliberately mislead. A player could cause a disaster and then rescue the survivors, and watch whether they come to see a merciful god rather than the cause of their suffering. The game ends without a verdict. Instead of scoring the player as good or evil, the final screen reports what happened: how long the civilization lasted, how many religions and wars it produced, how many deaths the player caused directly or indirectly, and what people believed at the end.',
+        'In the full design, the player can stay silent, bless, punish, send a sign, choose a prophet, reveal themselves, or mislead people on purpose. A player could cause a disaster, rescue the survivors, and see if they come to worship a merciful god. The game doesn’t judge the player at the end. The final screen just shows what happened. It lists how long the civilization lasted, how many religions and wars it had, how many deaths the player caused directly or indirectly, and what people believed at the end.',
         '“They spent their lives trying to understand you. Did you ever try to understand them?”'
       ]],
-      ['The current prototype', 'The playable prototype builds the first layer. The player changes the weather, villagers remember only what they witness, and observation notes record who saw each event. If a drought draws people to a place they remember and they see rain fall there, the event can become part of a shared ritual. A debug view compares a villager’s memories with what actually happened, and seeded runs can be replayed to see what changes when a rule is adjusted. I defined the intervention rules and built the prototype in TypeScript and Canvas with AI coding assistance.']
+      ['The current prototype', 'The playable prototype covers the first layer. The player changes the weather. Villagers remember only what they see, and observation notes record who saw each event. If a drought sends people to a place they remember and they see rain there, it can turn into a shared ritual. A debug view compares a villager’s memories with what really happened. Runs can be replayed with the same random seed to see what changes when a rule changes. I set the intervention rules and built the prototype in TypeScript and Canvas with help from AI coding tools.']
     ],
     media: [{ file: 'a-small-world.jpg', width: 1280, height: 720, alt: 'Pixel-art simulation map with an English observation panel and weather controls.', caption: 'The playable prototype with its observation notes translated into English for this screenshot.' }]
   },
   {
     group: 'playground', slug: 'pick-one-battle', title: 'Pick One Battle',
     role: 'Independent browser project', status: 'Public web tool', year: '2026',
-    summary: 'A website for the pick-one challenges popular in fan communities. It reached more than 8,000 users in three days through sharing alone.',
+    summary: 'A website for the pick-one challenges popular in fan communities. More than 8,000 people used it in its first three days, all through sharing.',
     topics: ['Browser tools', 'Fan communities'],
     sections: [
-      ['Background', 'At the time, extreme pick-one challenges were everywhere in online fan communities. From a long list of characters, songs, or pairings, you keep choosing one of two until a single favorite is left. I wanted to play, but the usual way meant downloading a blank template image and filling in every slot by hand. That was more effort than I wanted to spend, so I built a website that does the tedious part. Anyone can enter their own list and play through a bracket instantly.'],
-      ['Design', 'I designed the interaction around a series of two-option decisions. Undo and A/B shortcuts make long brackets easier to play. The exported image shows the choices across every round, which lets friends compare how they reached different winners. The site also supports tier lists and other shareable formats.'],
-      ['Reach', 'The site spread entirely through people sharing their results, mostly on Xiaohongshu. More than 8,000 people used it in the first three days, with no paid promotion.']
+      ['Background', 'At the time, extreme pick-one challenges were everywhere in online fan communities. You start with a long list of characters, songs, or ships and keep picking one of two until one favorite is left. I wanted to play, but you had to download a blank template image and fill in every slot by hand. I didn’t want to do that, so I built a website that does it for you. You enter your own list and start playing right away.'],
+      ['Design', 'The game is a series of two-option choices. Undo and A/B keyboard shortcuts make long brackets easier. The exported image shows your choices in every round, so friends can compare how they got to different winners. The site also has tier lists and other formats people can share.'],
+      ['Reach', 'The site spread only through people sharing their results, mostly on Xiaohongshu. More than 8,000 people used it in the first three days. I didn’t pay for any promotion.']
     ],
     media: [{ file: 'pick-one-battle.jpg', width: 1600, height: 1044, alt: 'Pick One Battle homepage with an illustrated face-off and controls to start or create a bracket.', caption: 'The public tool’s original Chinese homepage.' }],
     links: [{ label: 'Play Pick One Battle', href: 'https://www.pickpickpick.online/' }]
@@ -156,70 +156,70 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'trust-lab', title: 'Trust Lab',
     role: 'Game and interaction design', status: 'Prototype in development', year: '2026',
-    summary: 'An anti-fraud game that puts the player in the scammer’s seat and shows who is behind the numbers.',
+    summary: 'An anti-fraud game where you play the scammer and slowly see the people behind the numbers.',
     topics: ['Interaction design', 'Moral decision-making', 'Bilingual interfaces'],
     sections: [
-      ['Premise', 'Most anti-fraud education casts people as potential victims and hands them a list of warning signs. Trust Lab reverses the roles. The player works a fictional chat app as the scammer, talking with several AI characters at once. Each has an age, a job, a family, money worries, and needs of their own: a retired teacher who lives alone and is glad for the company, a college student who has not told her parents, an office worker whose savings were meant for his child’s tuition, and someone who has started planning a future with the player.'],
-      ['Moral drift', 'The scammer’s dashboard turns people into numbers: earnings, trust scores, contacts lost. Over time, players may start to see the characters the same way, as tasks or sources of income. The conversations keep pulling the other way, reminding the player that each number is a specific life. Along the way, players may notice their own choices shifting as lying starts to feel routine.'],
-      ['How it plays', 'Characters keep their own memories and go on with their lives while the player is busy in other chats. The player can pick from guided options or type freely, and each character’s trust, suspicion, feelings, and losses change in response. The scam itself stays fictional and abstract. The goal is to recognize manipulation and understand why an ordinary, reasonable, even well-educated person can fall for it, not to learn a script.'],
-      ['The ending', 'The final screen shows the player’s earnings and then what was behind them: how many people lost money, how many lost their life savings, how many families were affected, how many people truly trusted the player, and how many times the player chose not to do harm. From there, the player can read what became of each person.'],
-      ['Status', 'Still in development. The current prototype supports guided and free responses in English and Chinese, with a review of earlier choices at the end. The image above is a concept mockup, not a screenshot of the prototype.']
+      ['Premise', 'Most anti-fraud education treats people as possible victims and gives them a list of warning signs. Trust Lab flips the roles. You play the scammer in a made-up chat app and talk with several AI characters at once. Each one has an age, a job, a family, money problems, and needs of their own. One is a retired teacher who lives alone and is glad to have someone to talk to. One is a college student who hasn’t told her parents. One is an office worker whose savings were for his child’s tuition. Another has started planning a future with you.'],
+      ['Moral drift', 'The scammer’s dashboard turns people into numbers, like earnings, trust scores, and lost contacts. Over time, players may start to see the characters that way too, as tasks or income. The chats keep reminding them that each number is a real life. Players may notice their own choices changing as lying starts to feel normal.'],
+      ['How it plays', 'Characters have their own memories, and their lives go on while you’re busy in other chats. You can pick from options or type freely. Each character’s trust, suspicion, feelings, and losses change based on what you do. The scam itself stays made-up and abstract. The point is to recognize manipulation and to understand why ordinary, smart people fall for it. The game does not teach a script.'],
+      ['The ending', 'At the end, the game shows how much you earned. Then it shows the cost. It counts how many people lost money, how many lost all their savings, how many families were hurt, how many people truly trusted you, and how many times you chose not to cause harm. You can then read what happened to each person.'],
+      ['Status', 'Trust Lab is still in development. The current prototype has guided and free responses in English and Chinese, and players can review their earlier choices at the end. The image above is a concept mockup and not a screenshot of the prototype.']
     ],
     media: [{ file: 'trust-lab-concept.jpg', width: 1672, height: 941, alt: 'Concept mockup of Trust Lab showing a chat list, a conversation with a fictional retired teacher, her profile with a trust meter, and a results panel listing earnings and the people harmed.', caption: 'Concept mockup of the chat interface, a character profile, and the end-of-game results. All characters are fictional.' }]
   },
   {
     group: 'playground', slug: 'trust-fund-baby', title: 'Trust Fund Baby',
     role: 'Writing and game design', status: 'Playable text-game prototype', year: '2026',
-    summary: 'A life simulator fixed on Easy. The player is born rich and can fail without consequence, which raises the question of what is left to want.',
+    summary: 'A life simulator locked on Easy. You’re born rich and can fail with no real cost, so the question becomes what is left to want.',
     topics: ['Interactive fiction', 'Game systems'],
     sections: [
-      ['Premise', 'Most life simulators are about getting by: earning enough, moving up, and avoiding the mistake that ends a run. Trust Fund Baby starts where those games hope to end. The player is born into generational wealth and inherited connections, with older siblings set to take over the family business, so nothing depends on them. The difficulty is fixed on Easy. The game is not about survival. It is about what a person does once survival is guaranteed.'],
-      ['Unlimited retries', 'The real privilege here isn’t luxury. It’s being able to fail as many times as you want. The player can start a company that goes nowhere, make a film nobody watches, spend five years on a question with no commercial value, or never work at all. None of it costs them a home, health care, or the next attempt. A career becomes a choice of identity rather than a way to make a living, and it can be dropped at any time: a startup this year, racing the next, a PhD after that.'],
+      ['Premise', 'Most life simulators are about getting by. You earn money, move up, and avoid the mistake that ends your run. Trust Fund Baby starts where those games hope to end. You’re born into old money and inherited connections, and your older siblings will take over the family business. Nothing depends on you. The difficulty is locked on Easy. The game is not about survival. It is about what a person does once survival is guaranteed.'],
+      ['Unlimited retries', 'The real privilege here is being able to fail as many times as you want. You can start a company that goes nowhere, make a film no one watches, spend five years on a question with no commercial value, or never work at all. You never lose your home, your health care, or your next chance. A career becomes something you try on, and you can drop it any time. You might start a company this year, race cars next year, and do a PhD after that.'],
       ['The emptiness of Easy Mode', [
-        'There’s some satire in it too. If every wish can be met and no failure sticks, what is left to strive for? Alongside fame, connections, and freedom, the design experiments with two hidden attributes, emptiness and sense of self, that shift with how the player spends a life where nothing is at stake.',
+        'There’s some satire in it too. If every wish comes true and no failure sticks, what is left to work toward? Along with fame, connections, and freedom, the design tests two hidden stats, emptiness and sense of self. They change based on how you spend a life where nothing is at stake.',
         '“You lived a life with unlimited retries.”'
       ]],
-      ['Careers and endings', 'The design groups careers into finance, sports, entertainment and fashion, academia and philanthropy, politics, and pure leisure, and the prototype includes playable branches in finance, startups, academia, and the arts. The same career can end in very different places. A player who takes up racing might win a championship, become a fixture of the racing social scene, buy a team, or get bored and quit. Choices shift attributes such as family dependence and public reputation, and in one route family support can be withdrawn, leaving the player to absorb costs they could previously pass on.']
+      ['Careers and endings', 'The design groups careers into finance, sports, entertainment and fashion, academia and philanthropy, politics, and pure leisure. The prototype has playable paths in finance, startups, academia, and the arts. The same career can end in very different ways. If you take up racing, you might win a championship, become a regular on the racing social scene, buy a team, or get bored and quit. Your choices change stats like family dependence and public reputation. On one path your family cuts you off, and you have to deal with costs you used to pass on.']
     ],
     media: [{ file: 'trust-fund-baby-en.jpg', width: 1440, height: 1000, alt: 'Trust Fund Baby prototype showing career choices and the player’s financial and social resources.', caption: 'The original career selection screen, with the visible text translated into English for the portfolio.' }]
   },
   {
     group: 'playground', slug: 'doomsday-diner', title: 'Doomsday Diner',
     role: 'Game design', status: 'Playable Unity and Godot prototypes', year: '2026',
-    summary: 'A survival cooking game set in an abandoned resort in the forests of northeastern China. The world has ended, but you still have to eat.',
+    summary: 'A survival cooking game set in an abandoned resort in the forests of northeast China. The world has ended, but you still have to eat.',
     topics: ['Survival games', 'Regional food culture', 'Unity', 'Godot'],
     sections: [
-      ['Inspiration', 'I like apocalypse survival stories and zombie games, I go hiking when I can, and I miss the food of northeastern China. Doomsday Diner puts the three together. There are zombies, but the game isn’t about fighting them. It’s about how one ordinary person keeps living, one carefully made meal at a time, after the world has ended. That carries a very Northeastern attitude: whatever happens, eat your fill first. As people there say, better a hard life than a good death.'],
-      ['Setting', 'The game is set in 2026 in the forests near the Greater Khingan Mountains. The player, a backpacker on a hiking trip, sees an infected person attack someone on the road and runs into an abandoned resort hotel at the edge of the forest. The hotel closed around 2005 when its investment fell through, a leftover from the years when much of the Northeast was left behind. It has no electricity, but its old kitchen still works. The player barricades the doors and waits for rescue. Over time it becomes clear that the society they are waiting for may no longer exist.'],
-      ['Cooking to stay human', 'The player fishes, forages for wild greens and mushrooms, and hunts pheasant, rabbit, and roe deer. Each catch has to be cleaned, scaled, skinned, or butchered, and careless handling leads to waste or spoilage. Cooking happens over an open fire in an old iron wok. To get through a winter without a refrigerator, the player dries, salts, and smokes food, freezes it outdoors, and makes suancai, the region’s fermented cabbage. Hunger, sanity, and body temperature all matter, and a hot meal does as much for the player’s state of mind as for their stomach.'],
-      ['An old Northeastern cookbook', 'In the back kitchen, the player finds a worn cookbook, a chef’s notes, and records from the hotel’s working years. Some dishes belong to another time. Next to a recipe for braised bear paw, someone has written: “Can’t make this anymore. Not allowed now.” The recipes teach new ways to prepare and preserve food, turning the usual skill tree into regional knowledge, and they hint at the life that filled the hotel before it closed.'],
-      ['Prototypes', 'I built a first-person Unity prototype around moving through the space and handling ingredients and objects. For the Godot version, I reduced movement to clickable hotspots from a fixed first-person view, with dread that comes from suggestion rather than gore. The playable loop covers a day of managing food and rest: raw meat can be cooked for a meal or dried for later.']
+      ['Inspiration', 'I like apocalypse survival stories and zombie games. I go hiking when I can, and I miss the food of northeast China. Doomsday Diner puts these together. There are zombies, but you don’t spend the game fighting them. You spend it keeping one ordinary person alive, one carefully made meal at a time. That reflects a very northeastern attitude. Whatever happens, eat your fill first. As people there say, better a hard life than a good death.'],
+      ['Setting', 'The game takes place in 2026 in the forests near the Greater Khingan Mountains. You play a backpacker on a hiking trip. You see an infected person attack someone on the road and run into an abandoned resort hotel at the edge of the forest. The hotel closed around 2005 after its investment fell through, like many places in the Northeast in those years. It has no electricity, but the old kitchen still works. You block the doors and wait for rescue. Over time you realize the world you’re waiting for may be gone.'],
+      ['Cooking to stay human', 'You fish, gather wild greens and mushrooms, and hunt pheasant, rabbit, and roe deer. Everything has to be cleaned, scaled, skinned, or butchered, and careless handling wastes food or makes it spoil. You cook over an open fire in an old iron wok. There is no refrigerator, so to get through winter you dry, salt, and smoke food, freeze it outside, and make suancai, the region’s pickled cabbage. You have to watch hunger, sanity, and body temperature. A hot meal helps your mood as much as your hunger.'],
+      ['An old Northeastern cookbook', 'In the back kitchen you find an old cookbook, a chef’s notes, and records from when the hotel was open. Some dishes are from another time. Next to a recipe for braised bear paw, someone wrote “Can’t make this anymore. Not allowed now.” The recipes teach you new ways to prepare and store food. They work like a skill tree built from regional food knowledge. They also hint at the people who used to fill the hotel.'],
+      ['Prototypes', 'I built a first-person Unity prototype where you walk around and handle ingredients and objects. For the Godot version, I switched to clickable hotspots and a fixed first-person view. The scary parts come from hints and atmosphere, and the game avoids showing gore. The playable loop covers one day of managing food and rest. You can cook raw meat for a meal or dry it for later.']
     ],
     media: [{ file: 'doomsday-diner.jpg', width: 616, height: 1080, alt: 'The Godot prototype’s opening scene shows a forest trail and a Chinese narration box.', caption: 'Opening scene from the playable Godot prototype, shown in the original Chinese.' }]
   },
   {
     group: 'playground', slug: 'stockpile-survival', title: 'Stockpile Survival',
     role: 'Game design', status: 'Browser text-game prototype', year: '2025',
-    summary: 'A text survival game about an international student who wakes up three days before a zombie outbreak, with $10,000, 72 hours, and no way home.',
+    summary: 'A text survival game. You’re an international student who wakes up three days before a zombie outbreak with $10,000 and no way home.',
     topics: ['Interactive fiction', 'Resource management'],
     sections: [
-      ['Premise', 'The player is a Chinese international student in the United States who dies in a zombie apocalypse and wakes up three days before it begins. International flights have already stopped, so going home is not an option. The player has the money in their bank account, 72 hours, and one advantage: they know what is coming, and almost no one else does. The goal is to survive 180 days.'],
-      ['Far from home', 'The idea came partly from my own life as an international student. In many apocalypse stories, survivors find a car or a horse and make their way home across the country, as in The Last of Us. For a student whose family is on the other side of an ocean, that route does not exist. Even with a boat, there is no way to sail it home. In the game, you end up where a lot of international students actually would be: on your own, far from family, with only what you managed to get ready in three days.'],
-      ['Three days to prepare', 'For the first two days, society runs normally, so the player can still shop, look for a place to stay, and contact friends. On the third day, officials announce the crisis and panic sets in. On the fourth, the outbreak begins. Shopping follows real American life rather than an abstract survival store: generators, water filters, and building materials from a hardware store, and fuel and gas cans from a gas station. Money, time, vehicle space, and storage all limit what the player can bring home.'],
-      ['Shelter, friends, and a pet', 'Choosing a shelter means trading safety for access. A house near town makes scavenging easier and uses less fuel but carries more risk. A remote one is safer but can leave the player stranded once the fuel runs out. Players can decide whether to tell friends their secret and prepare together. Friends can disagree or need different things, but I deliberately avoided the familiar twist where a friend suddenly betrays the player. A cat or a dog lifts morale and needs its own food. In the design, a dog can also help hunt and scare off threats, but its barking can draw zombies. If morale hits zero, the game ends, no matter how much food is stored.'],
-      ['Browser prototype', 'The prototype is a text game that runs as a single HTML file and saves progress in the browser. It starts with $10,000 and a daily time budget, and its main loop is choosing a shelter, buying food and equipment, and deciding which tasks to finish before nightfall. A suburban house adds storage, and a lakeside house supplies water. The game tracks food, energy, morale, storage, and risk, and as the power grid becomes unreliable, cooking can require fuel.']
+      ['Premise', 'You’re a Chinese international student in the United States. You die in a zombie apocalypse and wake up three days before it starts. International flights have already stopped, so you can’t go home. You have the money in your bank account, 72 hours, and one advantage. You know what’s coming, and almost no one else does. The goal is to survive 180 days.'],
+      ['Far from home', 'The idea came partly from my own life as an international student. In a lot of apocalypse stories, survivors find a car or a horse and make their way home, like in The Last of Us. If your family is across an ocean, that isn’t possible. Even if you found a boat, you couldn’t sail it home. In the game, you end up where many international students would really be. You’re on your own and far from family, with only what you could get ready in three days.'],
+      ['Three days to prepare', 'For the first two days, everything runs normally. You can still shop, look for a place to stay, and call friends. On day three, the government announces the crisis and people panic. On day four, the outbreak begins. Shopping works like real life in the US. You buy generators, water filters, and building supplies at a hardware store, and fuel and gas cans at a gas station. Money, time, car space, and storage all limit what you can bring home.'],
+      ['Shelter, friends, and a pet', 'A house near town makes scavenging easier and uses less fuel, but it’s more dangerous. A remote house is safer, but you can get stuck there when the fuel runs out. You can decide whether to tell friends your secret and prepare together. Friends may disagree with you or need different things, but I left out the usual twist where a friend suddenly betrays you. A cat or a dog keeps your spirits up and needs its own food. In the design, a dog can also help hunt and scare off threats, but its barking can attract zombies. If morale hits zero, the game ends, no matter how much food you’ve stored.'],
+      ['Browser prototype', 'The prototype is a text game in a single HTML file, and it saves progress in the browser. You start with $10,000 and a daily time limit. Each day you choose a shelter, buy food and supplies, and decide what to finish before dark. A suburban house gives you more storage, and a lakeside house gives you water. The game tracks food, energy, morale, storage, and risk. Once the power grid fails, cooking can use up fuel.']
     ],
     media: [{ file: 'stockpile-survival-en.jpg', width: 1440, height: 1000, alt: 'Stockpile Survival dashboard in English showing the daily time budget, money, shelter, and pet status.', caption: 'The prototype dashboard with its visible text translated into English for this screenshot.' }]
   },
   {
     group: 'playground', slug: 'consumer-behavior-videos', title: 'Consumer Behavior in Short Videos',
     role: 'Creative production', status: 'Animated explainers', year: '2026',
-    summary: 'Short animated explainers that bring marketing research to Chinese short-video platforms, made with Claude and Remotion.',
+    summary: 'Short animated videos that explain marketing research for Chinese short-video platforms. I made them with Claude and Remotion.',
     topics: ['Animation', 'Research communication'],
     sections: [
-      ['Background', 'A trend of vibe-coded knowledge explainers took off on Chinese short-video platforms: people used AI coding tools to turn ideas from many fields into short animated videos. Almost no one was covering marketing research, even though much of it is surprising and easy to relate to. So I started making them myself with Claude.'],
-      ['Choosing the findings', 'I picked studies that start from familiar objects. One explains why calling produce “ugly” can make people more likely to buy it. The other shows why a loyalty card that comes with two free stamps gets finished faster, even when the number of purchases left is the same. Each video opens with the everyday object before introducing the research behind it.'],
-      ['Production', 'The videos are built in Remotion as 16:9 animations with timed scenes, motion graphics, and Chinese captions, without voiceover. I made them with Claude, working from the original papers. In the loyalty-card video, two cards appear side by side to show how progress can feel different even when the remaining work is the same.']
+      ['Background', 'Vibe-coded knowledge videos became popular on Chinese short-video platforms. People used AI coding tools to explain ideas from all kinds of fields. Almost no one was covering marketing research, even though a lot of it is surprising and easy to relate to. So I started making these videos with Claude.'],
+      ['Choosing the findings', 'I picked studies that start with everyday objects. One explains why calling produce “ugly” can make people more likely to buy it. The other shows why a loyalty card that starts with two free stamps gets finished faster, even when the number of purchases left is the same. Each video starts with the object and then gets to the research.'],
+      ['Production', 'The videos are 16:9 animations made in Remotion, with timed scenes, motion graphics, and Chinese captions and no voiceover. I made them with Claude, working from the original papers. In the loyalty card video, two cards appear side by side to show how the same amount of progress can feel different.']
     ],
     links: [{ label: 'Read the study on imperfect produce', href: 'https://doi.org/10.1177/0022242920988656' }, { label: 'Read the study on loyalty-card progress', href: 'https://doi.org/10.1509/jmkr.43.1.39' }],
     media: [
@@ -230,29 +230,29 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'meal-analysis', title: 'Dining Hall Meal Suggestions',
     role: 'Product design and front end', status: 'Team course project', year: '2026',
-    summary: 'A web app for Northwestern students that suggests dining hall meals based on past feedback, dietary preferences, allergens, and budget.',
+    summary: 'A web app that suggests dining hall meals to Northwestern students based on their feedback, diet, allergies, and budget.',
     topics: ['Product design', 'Web development'],
     sections: [
-      ['Background', 'Northwestern’s dining halls post their menus online, but a menu says little about what a particular student will enjoy or can safely eat. Students with allergies or specific diets check each station themselves, and nothing keeps track of which meals they liked.'],
-      ['Project question', 'How can a dining app turn daily menus into personal suggestions that account for allergens, dietary preferences, budget, and how a student felt about past meals?'],
-      ['My contribution', 'This was a team project for a Northwestern course. I designed the product flow and interface in Figma Make, from signing in to choosing a meal to leaving feedback, then built the React front end from that design and deployed it on Vercel. A teammate built the Supabase backend, which pulls daily menus from the campus dining site.'],
-      ['Outcome', 'In the deployed app, a student signs in, describes what they want, sees suggested items with allergen labels, and rates the meal afterward so later suggestions can improve.']
+      ['Background', 'Northwestern’s dining halls post their menus online. But a menu doesn’t tell a student what they’ll like or what’s safe for them to eat. Students with allergies or special diets have to check each station themselves, and nothing remembers which meals they liked.'],
+      ['Project question', 'How can an app turn daily menus into personal suggestions based on allergies, diet, budget, and past feedback?'],
+      ['My contribution', 'This was a team project for a Northwestern course. I designed the product flow and interface in Figma Make, from signing in to picking a meal to leaving feedback. I then built the React front end and deployed it on Vercel. A teammate built the Supabase backend. It pulls daily menus from the campus dining site.'],
+      ['Outcome', 'In the app, a student signs in, says what they want, gets suggestions with allergy labels, and rates the meal afterward. The ratings help improve later suggestions.']
     ],
     links: [{ label: 'Open the app', href: 'https://meal-analysis-site-1.vercel.app/' }]
   },
   {
     group: 'playground', slug: 'ai-cat-videos', title: 'AI Videos of My Cat',
     role: 'Generative media', status: 'Short AI-generated videos', year: '2026',
-    summary: 'Short AI-generated videos starring my black-and-white cat, made through a text-to-image-to-video pipeline.',
+    summary: 'Short AI videos starring my black-and-white cat, made by turning photos into images and then into video.',
     topics: ['Generative video', 'Prompt design'],
     sections: [
-      ['Background', 'Every video starts from a real photo of my long-haired black-and-white cat. I wanted to see whether a chain of AI models could put my cat into scenes that never happened and still keep it looking like my cat.'],
-      ['Pipeline', 'GPT turns the photo into an image prompt that keeps the scene but scripts a new pose or action. NanoBanana renders the keyframe, and I fix anatomy and lighting by hand. GPT then turns the still into a video prompt that specifies motion, camera, and what to avoid, and Veo 3 in Google Flow renders the clip. I choose the takes, edit them, and set the pacing.'],
+      ['Background', 'Every video starts with a real photo of my long-haired black-and-white cat. I wanted to see if a chain of AI models could put my cat in scenes that never happened and still keep it looking like my cat.'],
+      ['Pipeline', 'First, GPT writes an image prompt that keeps the scene from the photo and adds a new pose or action. NanoBanana makes the keyframe, and I fix the anatomy and lighting by hand. Then GPT writes a video prompt that sets the motion, the camera, and what to avoid. Veo 3 in Google Flow makes the clip. Last, I pick the best takes, edit them, and set the pacing.'],
       ['Prompt example', [
-        'Each image prompt pins down everything that should stay the same so the model does not drift, then scripts one new action. This is the prompt for a morning-stretch scene:',
+        'Each image prompt lists everything that should stay the same, so the model doesn’t drift, and then adds one new action. Here is the prompt for a morning stretch scene.',
         '“Generate a photorealistic image based on the original black-and-white cat in bed photo. Keep the same bedroom scene, bed, beige pillow, dark brown blanket, bedside table, cat-shaped alarm clock, window, curtains, and soft morning light unchanged. The black-and-white long-haired cat has just woken up and sits up from under the blanket, with only the upper body rising while the lower body remains naturally covered. The cat is doing a big, satisfying morning stretch: both front paws raised high and stretched wide, chest open, neck extended, mouth wide open as if yawning while stretching. Cute, sleepy, lively, cozy, realistic, like a real captured wake-up moment.”'
       ]],
-      ['Videos', 'Two finished videos so far: an English travel vlog, and a Chinese survival short in which the cat, stranded on an island, tries to start a fire by spinning at absurd speed. Both videos, the full pipeline, and more prompts are on the video page linked above.']
+      ['Videos', 'I’ve finished two videos. One is an English travel vlog. The other is a Chinese survival short where the cat, stranded on an island, tries to start a fire by spinning really fast. You can watch both and read more prompts on the video page linked above.']
     ],
     links: [{ label: 'Watch the videos and see the prompts', asset: 'assets/demos/ai-video.html' }],
     media: [{ file: 'ai-cat-video.jpg', width: 1600, height: 906, alt: 'AI-generated video frame of a black-and-white long-haired cat taking a selfie on a ferry, with other animal characters in the seats behind it and a Chinese caption.', caption: 'A frame from the Chinese island video. The caption reads “Off to the island for a team trip!”' }]

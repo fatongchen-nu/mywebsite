@@ -78,16 +78,16 @@ export const entries = [
   {
     group: 'projects', slug: 'household-shopping-decline', title: 'Predicting Household Purchase Declines',
     role: 'Independent Senior Capstone', status: 'Academic Capstone', institution: 'Northwestern University',
-    summary: 'An AutoResearch-style project in which AI agents ran 871 forecasting experiments on grocery transactions, with human auditing before a sealed holdout test.',
+    summary: 'My senior capstone. I used AI agents to run 871 forecasting experiments on grocery data and checked their results by hand before testing on held-out households.',
     topics: ['AI research agents', 'Transaction data', 'Predictive evaluation'],
     sections: [
-      ['Background', 'AutoResearch-style workflows let AI agents propose, run, and log experiments in a loop. That makes hundreds of model variations cheap to try, and also makes it easy to keep whatever happens to score well on one split. The capstone applies this workflow to a retail question: predicting when a household’s shopping is about to drop.'],
-      ['Project question', 'Can changes in basket contents and shopping intervals forecast a decline of at least 50% over the next four weeks, measured as average weekly transaction line items in weeks with recorded purchases? And how should a person supervise an agent-driven search so that its gains hold up?'],
+      ['Background', 'In an AutoResearch-style workflow, AI agents propose experiments, run them, and log the results in a loop. This makes it cheap to try hundreds of models. It also makes it easy to keep a result that only looks good by chance. I used this workflow on a retail question. I wanted to predict when a household is about to cut back on shopping.'],
+      ['Project question', 'Can changes in what a household buys and how often it shops predict a drop of at least 50% over the next four weeks? I measured the drop in average weekly transaction line items, counting only weeks with purchases. A second question was how a person should supervise the agents so their gains hold up.'],
       ['My contribution', [
-        'I set up the AutoResearch loop: I defined the prediction target and evaluation rules up front, gave the agents a recency, frequency, and monetary value baseline to beat, and had them generate and run 871 experiments on 2.5 million grocery transactions.',
-        'My main role was supervising the search. I read the experiment logs, overrode a greedy selection rule that would have dropped a useful group of features, rechecked promising changes against comparable runs, and used repeated cross-validation to catch gains that came from a single lucky split. I committed to the final specification before opening the sealed household holdout.'
+        'I set up the loop. I defined the prediction target and the evaluation rules before any experiments ran. I gave the agents a baseline built on recency, frequency, and spending to beat. They then generated and ran 871 experiments on 2.5 million grocery transactions.',
+        'Most of my work was supervising the search. I read the experiment logs and overrode a greedy selection rule that would have dropped a useful group of features. I rechecked promising changes against similar runs. I also used repeated cross-validation to catch gains that came from one lucky split. I locked the final model before opening the held-out households.'
       ]],
-      ['Results', 'The ratio of recent to historical basket value produced the strongest early gain. In a matched comparison, development AUC rose from 0.643 to 0.708. The final model reached 0.768 in repeated development cross-validation and 0.808 on the sealed household holdout.']
+      ['Results', 'The biggest early gain came from comparing a household’s recent basket value with its past basket value. In a matched comparison, this raised development AUC from 0.643 to 0.708. The final model reached 0.768 in repeated cross-validation and 0.808 on the held-out households.']
     ],
     results: { section: 'Results', label: 'Predictive performance', rows: [
       ['Recency, frequency, and monetary value baseline · development cross-validation', '0.610 AUC'],
@@ -99,16 +99,16 @@ export const entries = [
   {
     group: 'projects', slug: 'visualguide', title: 'VisualGuide',
     role: 'Founder', status: 'Assistive AI App',
-    summary: 'An Android app that turns a phone camera into spoken obstacle alerts for blind and low-vision users.',
+    summary: 'An Android app that uses the phone camera to warn blind and low-vision users about obstacles.',
     topics: ['Computer vision', 'Real-time detection', 'Human-centered design'],
     sections: [
-      ['Background', 'Computer vision now steers cars and drones through city streets, yet people who are blind or have low vision, who walk the same streets, have gained far less from it. I first saw what this technology could do on an autonomous driving research project at Ohio State, and I started VisualGuide in October 2025 to point it at that gap. A useful assistive camera has to surface the right cue in time, and an alert on every frame makes it harder to tell which one matters.'],
-      ['Project question', 'How can an Android app turn a live camera feed into timely spoken cues about nearby obstacles?'],
+      ['Background', 'Computer vision already helps cars and drones get around city streets. People who are blind or have low vision walk the same streets, but they have gained much less from it. I first worked with this technology on an autonomous driving research project at Ohio State. In October 2025, I started VisualGuide to bring it to blind and low-vision users. To be useful, the app has to give the right alert at the right time. If it alerts on every frame, people can’t tell which warning matters.'],
+      ['Project question', 'How can an Android app turn a live camera feed into spoken warnings about nearby obstacles, fast enough to be useful?'],
       ['My contribution', [
-        'I founded and led a small team and spoke with blind content creators about what makes a cue useful while moving. What they told me became the team’s priorities: keep the delay short, focus on obstacles close by, and don’t repeat the same alert over and over.',
-        'The team built the Android detection and alert pipeline. I helped decide how quickly a detection should turn into a spoken cue and how often the app should repeat it.'
+        'I founded and led a small team. I talked with blind content creators about what makes an alert useful while walking. From those talks, we set three priorities. Alerts had to come quickly, focus on nearby obstacles, and not repeat too often.',
+        'The team built the Android detection and alert system. I helped decide how fast a detection should turn into a spoken alert and how often the app should repeat it.'
       ]],
-      ['Outcome', 'We built a working Android app that runs on a phone, uses its camera to detect obstacles, and reads out spoken alerts. The screenshot shows the app waiting at a crosswalk during testing.']
+      ['Outcome', 'We built a working Android app. It runs on a phone, detects obstacles with the camera, and reads alerts aloud. The screenshot is from a test at a crosswalk.']
     ],
     media: [
       { section: 'Outcome', file: 'visualguide-crosswalk-test-en.jpg', width: 1939, height: 1720, alt: 'VisualGuide crosswalk test screen in Chinese, with numbered English labels for the language switch, the status message “Wait for the pedestrian signal,” the camera preview, the Stop button, and the prompt “Point the camera forward.”', caption: 'Crosswalk test, shown in the original Chinese interface with English labels.' }
@@ -118,16 +118,16 @@ export const entries = [
   {
     group: 'projects', slug: 'helo', title: 'Helo',
     role: 'Marketplace Design', status: 'Marketplace MVP',
-    summary: 'A local services marketplace that matches customers with providers automatically, the way Uber matches riders with drivers, instead of asking either side to search.',
+    summary: 'A local services marketplace that matches customers with providers automatically, the way Uber does for rides.',
     topics: ['Reputation systems', 'Bayesian ratings', 'Marketplace matching'],
     sections: [
-      ['Background', 'Hiring someone for a local job usually means scrolling through listings, comparing profiles, and messaging several providers before anyone is booked. Providers face the other side of the same problem: to get work, they have to market themselves and compete for attention one listing at a time. Helo works more like Uber. A customer describes the task, and the platform matches it to a suitable provider automatically. That puts a lot of weight on the matching rules, especially for new providers, who have little review history and would otherwise be judged on a handful of ratings.'],
-      ['Project question', 'How can a marketplace match customers with providers automatically while giving new providers a fair chance to be matched?'],
+      ['Background', 'Hiring someone for a local job usually means scrolling through listings, comparing profiles, and messaging several people. Providers have the opposite problem. To get work, they have to market themselves and compete for attention. Helo works more like Uber. A customer describes the task, and the platform matches it to a provider. So the matching rules matter a lot. They matter most for new providers, who have only a few reviews.'],
+      ['Project question', 'How can a marketplace match customers with providers automatically and still give new providers a fair chance?'],
       ['My contribution', [
-        'I led the product and reputation design around an early marketplace problem: how to make ratings useful when many providers are new. I specified Bayesian adjustment to stabilize sparse ratings and time weighting so recent experiences count more. I also looked at how to flag suspicious review patterns.',
-        'I worked on the quality and administrative review flows alongside matching. The hardest question was how many reviews a new provider should need before their rating really changes how often they get matched.'
+        'I led the product and rating design. The main problem was making ratings useful when many providers are new. I used a Bayesian adjustment so a few reviews don’t swing a rating too far. I also weighted recent reviews more heavily and looked at how to flag suspicious review patterns.',
+        'I also worked on the quality and admin review flows. The hardest question was how many reviews a new provider should need before their rating really changes how often they get matched.'
       ]],
-      ['Outcome', 'The MVP included task posting, service categories, matching, and administrative review. The archived landing page shows how customers submitted a request.']
+      ['Outcome', 'The MVP had task posting, service categories, matching, and admin review. The screenshot shows how a customer posts a request.']
     ],
     media: [{ section: 'Outcome', file: 'helo-mvp-august.jpg', width: 1600, height: 894, alt: 'Helo landing screen with task posting and a sample local service request.', caption: 'Archived screenshot of the Helo marketplace MVP.' }]
   },
