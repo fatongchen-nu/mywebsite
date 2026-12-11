@@ -13,10 +13,10 @@ const navigation = [
   ['Playground', 'playground/'], ['Leadership', 'entrepreneurship/'], ['About', 'about/']
 ];
 const listing = {
-  research: ['Research', 'I’m interested in consumer judgment, self-presentation, and how people respond to systems that learn from their behavior.'],
-  projects: ['Selected Projects', 'Education tools, product prototypes, data analysis, and AI workflows.'],
-  playground: ['Playground', 'Games, interactive experiments, and short videos.'],
-  entrepreneurship: ['Entrepreneurship & Leadership', 'An AI healthcare venture and the student comedy club I started at Ohio State.']
+  research: ['Research', 'I’m curious about how people form opinions, what they choose to share, and how technology shapes both.'],
+  projects: ['Selected Projects', 'I’ve built tools for teachers, designed apps and prototypes, and worked with data from online stores and grocery trips.'],
+  playground: ['Playground', 'This is where I put the games, experiments, and short videos I make for fun.'],
+  entrepreneurship: ['Entrepreneurship & Leadership', 'I co-founded a healthcare AI startup and started a comedy club at Ohio State.']
 };
 const site = process.env.SITE_URL ? new URL(process.env.SITE_URL.replace(/\/?$/, '/')) : null;
 const escape = (value) => String(value).replace(/[&<>"']/g, (character) =>
@@ -124,7 +124,7 @@ function home() {
   <p class="label hero-label">Personal Research &amp; Creative Portfolio</p>
   <h1>Fatong <em>(Moria)</em> Chen <span class="hero-native" lang="zh-CN">${escape(profile.nameZh)}</span></h1>
   <p class="hero-degree">B.A. in Data Science</p>
-  <p class="hero-bio">I’m interested in how people form preferences and how the audiences they have in mind shape what they express.</p>
+  <p class="hero-bio">I’m interested in how people figure out what they like and how what they share changes depending on who’s listening.</p>
   <div class="hero-links"><a class="button" href="${urlFrom('', 'research/')}">Explore research <span aria-hidden="true">↗</span></a><a class="text-link" href="${urlFrom('', 'projects/')}">See projects <span aria-hidden="true">↗</span></a></div>
 </div></section>
 <section class="wrap section">
@@ -241,7 +241,7 @@ function detail(entry) {
 
 function about() {
   return layout('about/', 'About', 'Fatong Chen’s interests in consumer behavior, language, and technology.', `
-<section class="page-intro"><div class="wrap"><h1>What I’m curious about</h1><p>I’m Fatong Chen. I also go by Moria.</p></div></section>
+<section class="page-intro"><div class="wrap"><h1>What I’m curious about</h1><p>I’m Fatong Chen, and I go by Moria, too.</p></div></section>
 <div class="wrap about-layout section">
   <div class="article-copy">
     <p>I’m interested in the gap between what people express and what they privately think. Someone might give feedback differently depending on who asked, or click on something because they want to teach an algorithm what to recommend. I want to understand how people make those choices and whether expressing a preference can change it.</p>

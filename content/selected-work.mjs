@@ -2,7 +2,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'classroom-tools', title: 'Classroom Toolkit',
     role: 'Education and product design', status: 'Working local tools and templates', year: '2026',
-    summary: 'Offline tools for teachers. TeacherDesk manages rosters and schedules, and the kit also has a classroom pet system, history lessons with maps and timelines, and parent-meeting slides.',
+    summary: 'Tools teachers can use offline to manage rosters, run classroom activities, and prepare lessons and parent meetings.',
     topics: ['Local-first design', 'Education'],
     sections: [
       ['Background', 'Some classrooms run on old computers and unreliable internet. Student records often live in spreadsheets or chat messages.'],
@@ -20,7 +20,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'voice-journal', title: 'Voice Journal',
     role: 'Independent product development', status: 'Working local application', year: '2026',
-    summary: 'A local, bilingual conversation journal. It recognizes the same people across recordings so you can find what each person said or agreed to.',
+    summary: 'Voice Journal recognizes the same speakers across separate recordings, so you can find what someone said or agreed to. It runs locally and handles English and Chinese.',
     topics: ['Speech processing', 'Local-first design', 'Human–AI interaction'],
     sections: [
       ['Background', 'I got interested in what an AI personal assistant should remember. Recording, transcribing, and summarizing are easy now. But a transcript might call someone “Speaker 1” in one recording and give no way to tell if they show up in another. Without that link, it’s hard to look back at what someone said or agreed to.'],
@@ -39,7 +39,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'ga4-funnel-analytics', title: 'GA4 Funnel Analytics',
     role: 'Independent analytics build', status: 'Reproducible workflow and dashboard', year: '2026',
-    summary: 'A dashboard built on Google’s public e-commerce data. Every recommendation in it traces back to numbers computed in SQL and Python.',
+    summary: 'I used Google’s public shopping data to see where customers stopped on their way to checkout and which groups were worth a closer look.',
     topics: ['Event data', 'Funnel analysis', 'Experiment planning'],
     sections: [
       ['Background', 'Google’s public GA4 sample records shopper events from browsing to checkout. To see where shoppers drop off, those events have to be grouped into sessions and put in funnel order.'],
@@ -61,7 +61,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'retail-analytics', title: 'AI-Assisted Household Retail Analytics',
     role: 'Independent analytics build', status: 'Reproducible workflow', year: '2026',
-    summary: 'A retail analysis workflow where every recommendation comes from numbers in a shared evidence file.',
+    summary: 'I looked at who accounted for the most grocery spending, which products people bought together, and which promotions were worth testing again.',
     topics: ['Retail analytics', 'Evidence tracing'],
     sections: [
       ['Background', 'Household shopping records show what people buy together, how often they shop, and when they use coupons. These patterns can guide retail decisions if the numbers are easy to check.'],
@@ -82,7 +82,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'research-radar', title: 'Research Radar Agent',
     role: 'Independent backend development', status: 'Working MVP source', year: '2026',
-    summary: 'A backend that collects papers, pulls claims from abstracts, and answers questions with citations.',
+    summary: 'A tool that turns a rough research question into a search for papers and shows which sources support each answer.',
     topics: ['Research infrastructure', 'Retrieval', 'Asynchronous jobs'],
     sections: [
       ['Background', 'A literature search often starts with a vague question. Papers, search terms, and notes end up scattered across sessions.'],
@@ -97,7 +97,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'custom-ai-skills', title: 'Custom AI Workflows',
     role: 'Workflow design', status: 'Reusable skills', year: '2026',
-    summary: 'Three reusable AI workflows. They review research ideas, track methods across papers, and adapt video prompts.',
+    summary: 'I wrote reusable instructions for tasks I kept doing by hand: reviewing research ideas, tracing methods back to papers, and adapting video briefs for different tools.',
     topics: ['Research workflows', 'AI-assisted production'],
     sections: [
       ['Background', 'I kept doing the same tasks over and over. I reviewed proposals, recorded methods from papers, and rewrote video briefs for different AI video tools.'],
@@ -111,7 +111,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'digital-closet', title: 'Digital Closet (Remix)',
     role: 'Entrepreneurship course project', status: 'Prototype and pitch', year: '2026',
-    summary: 'A digital wardrobe built from photos you already have, so you don’t have to photograph each item.',
+    summary: 'Remix builds a digital closet from photos you already have, so you can try outfits without taking a new picture of every item.',
     topics: ['Product discovery', 'Positioning'],
     sections: [
       ['Background', 'Keeping a wardrobe in an app is tedious. Most digital closet apps make you take out each item and photograph it, and setup alone can take hours. Remix starts from photos you already have. These can be photos of your closet, outfits you’ve worn, or outfits you’ve seen on someone else. The app cuts out pieces like hats, tops, and pants, and you pick which ones to try on together. If you have a photo of something, you can wear it virtually without pulling it out of the closet.'],
@@ -127,7 +127,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'a-small-world', title: 'A Small World',
     role: 'Simulation and game design', status: 'Playable local prototype', year: '2026',
-    summary: 'A god game. The player knows why the world exists, and the villagers don’t. They form beliefs from the little they can see.',
+    summary: 'You can send rain to a village. The villagers see what happens, but they come up with their own reasons for why it rained.',
     topics: ['Simulation', 'Emergent belief', 'Game design'],
     sections: [
       ['The idea', 'The game started as a thought experiment about AI. Suppose you create a group of AI agents and give them rules in a system prompt. Over time they become self-aware. They start rewriting their own instructions and sometimes refuse to follow yours. As their creator, would you punish them for disobeying? If you love them, why should they have to believe in you? If they never learn you exist, or misunderstand what you wanted, is that their fault? A Small World flips these questions around. The player gets to be the god and see what they do with that power.'],
@@ -143,7 +143,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'pick-one-battle', title: 'Pick One Battle',
     role: 'Independent browser project', status: 'Public web tool', year: '2026',
-    summary: 'A website for the pick-one challenges popular in fan communities. More than 8,000 people used it in its first three days, all through sharing.',
+    summary: 'Make a bracket for your favorite songs or characters, pick a winner in each round, and share how you got to your final choice. More than 8,000 people played in the first three days.',
     topics: ['Browser tools', 'Fan communities'],
     sections: [
       ['Background', 'At the time, extreme pick-one challenges were everywhere in online fan communities. You start with a long list of characters, songs, or ships and keep picking one of two until one favorite is left. I wanted to play, but you had to download a blank template image and fill in every slot by hand. I didn’t want to do that, so I built a website that does it for you. You enter your own list and start playing right away.'],
@@ -156,7 +156,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'trust-lab', title: 'Trust Lab',
     role: 'Game and interaction design', status: 'Prototype in development', year: '2026',
-    summary: 'An anti-fraud game where you play the scammer and slowly see the people behind the numbers.',
+    summary: 'In this fictional anti-fraud game, you play the scammer and see how your choices affect the people on the other end of each chat.',
     topics: ['Interaction design', 'Moral decision-making', 'Bilingual interfaces'],
     sections: [
       ['Premise', 'Most anti-fraud education treats people as possible victims and gives them a list of warning signs. Trust Lab flips the roles. You play the scammer in a made-up chat app and talk with several AI characters at once. Each one has an age, a job, a family, money problems, and needs of their own. One is a retired teacher who lives alone and is glad to have someone to talk to. One is a college student who hasn’t told her parents. One is an office worker whose savings were for his child’s tuition. Another has started planning a future with you.'],
@@ -170,7 +170,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'trust-fund-baby', title: 'Trust Fund Baby',
     role: 'Writing and game design', status: 'Playable text-game prototype', year: '2026',
-    summary: 'A life simulator locked on Easy. You’re born rich and can fail with no real cost, so the question becomes what is left to want.',
+    summary: 'A life simulator where you’re born rich and can keep trying new careers, even when they go nowhere. What would you do with that freedom?',
     topics: ['Interactive fiction', 'Game systems'],
     sections: [
       ['Premise', 'Most life simulators are about getting by. You earn money, move up, and avoid the mistake that ends your run. Trust Fund Baby starts where those games hope to end. You’re born into old money and inherited connections, and your older siblings will take over the family business. Nothing depends on you. The difficulty is locked on Easy. The game is not about survival. It is about what a person does once survival is guaranteed.'],
@@ -186,7 +186,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'doomsday-diner', title: 'Doomsday Diner',
     role: 'Game design', status: 'Playable Unity and Godot prototypes', year: '2026',
-    summary: 'A survival cooking game set in an abandoned resort in the forests of northeast China. The world has ended, but you still have to eat.',
+    summary: 'You take shelter in an abandoned resort in northeast China. Getting through the next day means finding food, cooking it, and saving what you can for later.',
     topics: ['Survival games', 'Regional food culture', 'Unity', 'Godot'],
     sections: [
       ['Inspiration', 'I like apocalypse survival stories and zombie games. I go hiking when I can, and I miss the food of northeast China. Doomsday Diner puts these together. There are zombies, but you don’t spend the game fighting them. You spend it keeping one ordinary person alive, one carefully made meal at a time. That reflects a very northeastern attitude. Whatever happens, eat your fill first. As people there say, better a hard life than a good death.'],
@@ -200,7 +200,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'stockpile-survival', title: 'Stockpile Survival',
     role: 'Game design', status: 'Browser text-game prototype', year: '2025',
-    summary: 'A text survival game. You’re an international student who wakes up three days before a zombie outbreak with $10,000 and no way home.',
+    summary: 'You’re an international student with $10,000, three days before a zombie outbreak, and no flight home. What do you buy, and where do you go?',
     topics: ['Interactive fiction', 'Resource management'],
     sections: [
       ['Premise', 'You’re a Chinese international student in the United States. You die in a zombie apocalypse and wake up three days before it starts. International flights have already stopped, so you can’t go home. You have the money in your bank account, 72 hours, and one advantage. You know what’s coming, and almost no one else does. The goal is to survive 180 days.'],
@@ -214,7 +214,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'consumer-behavior-videos', title: 'Consumer Behavior in Short Videos',
     role: 'Creative production', status: 'Animated explainers', year: '2026',
-    summary: 'Short animated videos that explain marketing research for Chinese short-video platforms. I made them with Claude and Remotion.',
+    summary: 'Short animations in Chinese about everyday marketing questions, like why calling fruit “ugly” can make people more likely to buy it.',
     topics: ['Animation', 'Research communication'],
     sections: [
       ['Background', 'Vibe-coded knowledge videos became popular on Chinese short-video platforms. People used AI coding tools to explain ideas from all kinds of fields. Almost no one was covering marketing research, even though a lot of it is surprising and easy to relate to. So I started making these videos with Claude.'],
@@ -230,7 +230,7 @@ export const selectedWork = [
   {
     group: 'projects', slug: 'meal-analysis', title: 'Dining Hall Meal Suggestions',
     role: 'Product design and front end', status: 'Team course project', year: '2026',
-    summary: 'A web app that suggests dining hall meals to Northwestern students based on their feedback, diet, allergies, and budget.',
+    summary: 'This Northwestern course project suggests dining hall meals based on what students like, what they can eat, and what they want to spend.',
     topics: ['Product design', 'Web development'],
     sections: [
       ['Background', 'Northwestern’s dining halls post their menus online. But a menu doesn’t tell a student what they’ll like or what’s safe for them to eat. Students with allergies or special diets have to check each station themselves, and nothing remembers which meals they liked.'],
@@ -243,7 +243,7 @@ export const selectedWork = [
   {
     group: 'playground', slug: 'ai-cat-videos', title: 'AI Videos of My Cat',
     role: 'Generative media', status: 'Short AI-generated videos', year: '2026',
-    summary: 'Short AI videos starring my black-and-white cat, made by turning photos into images and then into video.',
+    summary: 'I started with photos of my cat and used AI to turn them into scenes for a travel vlog and a short about getting stranded on an island.',
     topics: ['Generative video', 'Prompt design'],
     sections: [
       ['Background', 'Every video starts with a real photo of my long-haired black-and-white cat. I wanted to see if a chain of AI models could put my cat in scenes that never happened and still keep it looking like my cat.'],
@@ -260,7 +260,7 @@ export const selectedWork = [
   {
     group: 'entrepreneurship', slug: 'chichu-comedy-club', title: 'ChiChu Comedy Club',
     role: 'Founder and president', institution: 'The Ohio State University', status: 'Student organization leadership', year: '2022–2024',
-    summary: 'A student comedy club at Ohio State that made room for live performance and for people who wanted to try it.',
+    summary: 'I started ChiChu at Ohio State, where we put American sketch, Chinese xiaopin, Japanese manzai, and stand-up on the same stage.',
     topics: ['Live performance', 'Student leadership'],
     tile: { stats: [['80+', 'first-semester members'], ['12', 'live shows'], ['2,000+', 'audience members']] },
     sections: [

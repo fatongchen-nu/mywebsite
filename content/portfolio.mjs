@@ -11,7 +11,7 @@ export const entries = [
   {
     group: 'research', slug: 'algorithms-as-an-audience', title: 'Algorithms as an Audience for Self-Presentation',
     role: 'Independent Research Proposal', status: 'Proposal only · No study conducted',
-    summary: 'Can the signals we send to a recommender change what we like before it sends anything back?',
+    summary: 'If you like a video just to train your feed, could that click change how you feel about it before the feed changes?',
     topics: ['Self-perception', 'Preference formation', 'Recommendation systems'],
     sections: [
       ['Background', 'Someone who wants to see more educational videos might like a clip they barely enjoy to teach the feed what to show next. The click expresses a goal that differs from their current taste. The proposal asks what happens to that taste before the feed has a chance to respond.'],
@@ -24,7 +24,7 @@ export const entries = [
   {
     group: 'research', slug: 'calling-the-platforms-ai', title: 'Calling the Platform’s AI',
     role: 'Independent Research Proposal', status: 'Proposal only · No study conducted',
-    summary: 'Can asking a platform’s AI to summarize a published post change who sees it in recommendations?',
+    summary: 'If a creator asks a platform’s AI to summarize a post, does that change who the platform recommends it to?',
     topics: ['Creator strategy', 'Recommendation systems', 'Content visibility'],
     sections: [
       ['Background', 'A title or tag may omit details that would help a recommender match a post to the right audience. On platforms with an AI assistant in the comments, a creator may be able to ask it to summarize their own post. A reply shows that the assistant can respond. Whether it processes anything new or shares information with the recommender remains unknown.'],
@@ -37,7 +37,7 @@ export const entries = [
   {
     group: 'research', slug: 'political-and-moral-expression', title: 'Political Expression',
     role: 'Research Assistant', status: 'Research Assistantship', institution: 'Kellogg School of Management',
-    summary: 'How do people express political views in different social settings?',
+    summary: 'How does what people say about politics change with the audience?',
     sections: [
       ['Background and research question', 'People express political views in settings with different audiences and norms. The project asks how those settings relate to which views people share and how they express them.'],
       ['My contribution', 'My work spans study design, analysis, and writing: reviewing the literature to define what to measure, building topic models and text-based measures of political and moral language, analyzing how expression differs across contexts, and drafting the methods for the paper.'],
@@ -47,7 +47,7 @@ export const entries = [
   {
     group: 'research', slug: 'content-versus-delivery', title: 'Content and Delivery in Feedback',
     role: 'Research Assistant', status: 'Research Assistantship', institution: 'Columbia Business School',
-    summary: 'What do people attend to when they expect to give feedback?',
+    summary: 'When people know they’ll be asked for feedback, do they pay more attention to what was said or how it was said?',
     sections: [
       ['Background and research question', 'Feedback can concern what was communicated or how it was delivered. The project asks whether anticipating a request for feedback shifts attention toward either aspect.'],
       ['My contribution', 'My work covered developing and validating an LLM-based method for coding open-ended feedback, testing how robust the study’s conclusions are, applying the method across studies, and drafting the Methods section and Web Appendix.'],
@@ -57,7 +57,7 @@ export const entries = [
   {
     group: 'research', slug: 'ai-digital-twins', title: 'AI Digital Twins and Individual Differences',
     role: 'Research Assistant', status: 'Research Assistantship', institution: 'Columbia Business School',
-    summary: 'Can a simulated response capture what is distinctive about the particular person it represents?',
+    summary: 'When AI answers on someone’s behalf, does the response still reflect what makes that person different from others?',
     topics: ['Persona simulation', 'Language analysis'],
     sections: [
       ['Background and research question', 'An AI-generated answer can sound plausible while revealing little about the particular person it represents. The project asks whether simulated responses preserve meaningful individual differences in how people express themselves.'],
@@ -68,7 +68,7 @@ export const entries = [
   {
     group: 'research', slug: 'educational-captions', title: 'AI-Generated Educational Content and Hallucination Mitigation',
     role: 'Research Intern', status: 'Internship Project', institution: 'National Engineering Laboratory for Cyberlearning and Intelligent Technology',
-    summary: 'How can generated captions explain a science demonstration accurately enough to support learning?',
+    summary: 'I checked AI-written captions against videos of classroom science demos to see where they got the details wrong.',
     topics: ['Factual evaluation', 'Prompt design', 'Educational AI'],
     sections: [
       ['Background and research question', 'Captions for K–12 science demonstrations need to describe what students can actually see. Even a fluent caption can introduce an object or event that does not appear in the footage. The project asked how to identify these errors and prompt for descriptions grounded in the video.'],
@@ -78,7 +78,7 @@ export const entries = [
   {
     group: 'projects', slug: 'household-shopping-decline', title: 'Predicting Household Purchase Declines',
     role: 'Independent Senior Capstone', status: 'Academic Capstone', institution: 'Northwestern University',
-    summary: 'My senior capstone. I used AI agents to run 871 forecasting experiments on grocery data and checked their results by hand before testing on held-out households.',
+    summary: 'For my senior capstone, I used AI agents to run 871 experiments on grocery data, then reviewed their work before testing whether the model could predict when households would shop less.',
     topics: ['AI research agents', 'Transaction data', 'Predictive evaluation'],
     sections: [
       ['Background', 'In an AutoResearch-style workflow, AI agents propose experiments, run them, and log the results in a loop. This makes it cheap to try hundreds of models. It also makes it easy to keep a result that only looks good by chance. I used this workflow on a retail question. I wanted to predict when a household is about to cut back on shopping.'],
@@ -99,7 +99,7 @@ export const entries = [
   {
     group: 'projects', slug: 'visualguide', title: 'VisualGuide',
     role: 'Founder', status: 'Assistive AI App',
-    summary: 'An Android app that uses the phone camera to warn blind and low-vision users about obstacles.',
+    summary: 'An Android app that uses the phone camera to spot nearby obstacles and give spoken alerts to blind and low-vision users.',
     topics: ['Computer vision', 'Real-time detection', 'Human-centered design'],
     sections: [
       ['Background', 'Computer vision already helps cars and drones get around city streets. People who are blind or have low vision walk the same streets, but they have gained much less from it. I first worked with this technology on an autonomous driving research project at Ohio State. In October 2025, I started VisualGuide to bring it to blind and low-vision users. To be useful, the app has to give the right alert at the right time. If it alerts on every frame, people can’t tell which warning matters.'],
@@ -118,7 +118,7 @@ export const entries = [
   {
     group: 'projects', slug: 'helo', title: 'Helo',
     role: 'Marketplace Design', status: 'Marketplace MVP',
-    summary: 'A local services marketplace that matches customers with providers automatically, the way Uber does for rides.',
+    summary: 'Describe a job you need done, and Helo matches you with a local service provider.',
     topics: ['Reputation systems', 'Bayesian ratings', 'Marketplace matching'],
     sections: [
       ['Background', 'Hiring someone for a local job usually means scrolling through listings, comparing profiles, and messaging several people. Providers have the opposite problem. To get work, they have to market themselves and compete for attention. Helo works more like Uber. A customer describes the task, and the platform matches it to a provider. So the matching rules matter a lot. They matter most for new providers, who have only a few reviews.'],
@@ -134,7 +134,7 @@ export const entries = [
   {
     group: 'entrepreneurship', slug: 'stealth-ai-startup', title: 'Stealth AI Startup',
     role: 'Co-Founder', status: 'Healthcare AI · In stealth',
-    summary: 'A healthcare AI startup I co-founded in 2026, currently in stealth.',
+    summary: 'I co-founded a healthcare AI startup in 2026. It’s currently in stealth.',
     sections: [
       ['The company', 'The company is in stealth. It builds AI for healthcare, with a focus on eldercare.'],
       ['My role', 'As a co-founder, I lead business strategy, fundraising, and commercialization. Much of the work is translation: explaining what the technology can do in terms that investors, hospitals, and care providers can evaluate, and shaping how the product is positioned for each of them.']
